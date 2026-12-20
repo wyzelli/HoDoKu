@@ -1,0 +1,181 @@
+<!--
+/*
+ * Copyright (C) 2008-12  Bernhard Hobiger
+ *
+ * This file is part of HoDoKu.
+ *
+ * HoDoKu is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License
+ * as published by the Free Software Foundation, either version 3
+ * of the License, or (at your option) any later version.
+ *
+ * HoDoKu is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+ */
+    Document   : keyboard_fr
+    Traduction française de keyboard.html
+-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+  <head>
+    <style type="text/css" media="all">
+    <!--
+    body {
+        font-family: Arial, sans-serif;
+        font-size: 12pt;
+        line-height: 25pt;
+    }
+
+    h1 {
+        font-size: 14pt;
+        font-weight: bold;
+    }
+
+    dt {
+        font-weight: bold;
+        margin: 5px;
+    }
+
+    dd {
+        margin: 5px;
+        margin-left: 40px;
+        margin-bottom: 10px;
+    }
+    -->
+    </style>
+    <title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  </head>
+  <body>
+    <h1>Fonctionnement normal</h1>
+    <dl>
+        <dt>Utilisation de la souris (fonctionnement normal)</dt>
+        <dd>Un clic sur une cellule sélectionne cette cellule. Maintenir [ctrl] ou [shift] pendant le clic permet de sélectionner une zone de cellules. Saisie des valeurs et des candidats :
+        <ul>
+            <li>Un double-clic sur un candidat le place dans la cellule.</li>
+            <li>Si une cellule ne possède plus qu'un seul candidat, un double-clic sur la cellule place ce candidat dans celle-ci.</li>
+            <li>Si des filtres sont appliqués, un double-clic sur une cellule filtrée place le candidat filtré dans la cellule, s'il s'agit d'un single caché.</li>
+            <li>Un double-clic sur un candidat en maintenant [ctrl] active ou désactive ce candidat.</li>
+        </ul>
+        </dd>
+        <dt>Utilisation de la souris (mode alternatif)</dt>
+        <dd>La sélection d'une zone fonctionne comme décrit ci-dessus. Saisie des valeurs et des candidats :
+        <ul>
+            <li>Un clic gauche sur un candidat le place dans la cellule.</li>
+            <li>Si une cellule ne possède plus qu'un seul candidat, un clic gauche sur une zone vide de la cellule place ce candidat dans celle-ci.</li>
+            <li>Si des filtres sont appliqués, un clic gauche sur une zone vide d'une cellule filtrée place le candidat filtré dans la cellule, s'il s'agit d'un single caché.</li>
+            <li>Un clic droit sur un candidat le supprime ; un clic droit sur une zone vide d'une cellule active le candidat correspondant.</li>
+        </ul>
+        </dd>
+        <dt>Utilisation de la souris (mode coloriage)</dt>
+        <dd>Un clic sur une couleur de la barre d'état ou de la vue « Cellule active » active le mode coloriage. Un clic sur une cellule ou un candidat active ou désactive la couleur sélectionnée pour cette cellule ou ce candidat. La touche [X] échange la couleur principale avec la couleur secondaire. Un clic sur la couleur d'arrière-plan ou une pression sur [esc] quitte le mode coloriage. Un clic sur le panneau contenant le « R » quitte le mode coloriage et efface toutes les couleurs.
+        </dd>
+        <dt>[gauche], [haut], [droite], [bas]</dt>
+        <dd>Déplace le curseur (la cellule en surbrillance).</dd>
+        <dt>[shift][gauche], [shift][haut], [shift][droite], [shift][bas]</dt>
+        <dd>Agrandit la zone de cellules sélectionnées.</dd>
+        <dt>[shift][ctrl][gauche], [shift][ctrl][haut], [shift][ctrl][droite], [shift][ctrl][bas]</dt>
+        <dd>Si des filtres sont appliqués, déplace le curseur vers la cellule non résolue suivante contenant le candidat filtré.</dd>
+        <dt>[ctrl][gauche], [ctrl][haut], [ctrl][droite], [ctrl][bas]</dt>
+        <dd>Déplace le curseur vers la cellule non résolue suivante.</dd>
+        <dt>[début]</dt>
+        <dd>Déplace le curseur vers la colonne la plus à gauche.</dd>
+        <dt>[fin]</dt>
+        <dd>Déplace le curseur vers la colonne la plus à droite.</dd>
+        <dt>[ctrl][début]</dt>
+        <dd>Déplace le curseur vers la ligne supérieure.</dd>
+        <dt>[ctrl][fin]</dt>
+        <dd>Déplace le curseur vers la ligne inférieure.</dd>
+        <dt>[1] ... [9]</dt>
+        <dd>Place la valeur dans la cellule sélectionnée ; les valeurs initiales (en noir) ne peuvent pas être remplacées.</dd>
+        <dt>[Ctrl][1] ... [Ctrl][9]</dt>
+        <dd>Active ou désactive le candidat correspondant dans la cellule sélectionnée.</dd>
+        <dt>[espace]</dt>
+        <dd>Si un filtre est actif (voir ci-dessous), active ou désactive le candidat filtré.</dd>
+        <dt>[suppr], [retour arrière], [0]</dt>
+        <dd>Efface la valeur de la cellule (les valeurs initiales ne peuvent pas être effacées).</dd>
+    </dl>
+
+    <h1>Filtres</h1>
+    <p>Il existe deux types de filtres : afficher toutes les cellules dans lesquelles un chiffre peut être placé (les cellules apparaissent en vert), ou afficher toutes les cellules dans lesquelles un chiffre est interdit (les cellules apparaissent en rouge).</p>
+    <dl>
+        <dt>[F1] ... [F9]</dt>
+        <dd>Définit ou active/désactive le chiffre filtré.</dd>
+        <dt>[shift][F1] ... [shift][F9]</dt>
+        <dd>Définit ou active/désactive le chiffre filtré et change le mode du filtre (autorisé/interdit).</dd>
+        <dt>[ctrl][F1] ... [ctrl][F9]</dt>
+        <dd>Ajoute ou retire le candidat de l'ensemble des candidats filtrés. Si plusieurs candidats sont sélectionnés pour le filtrage, le programme affiche soit toutes les cellules contenant au moins un candidat filtré (« OU »), soit uniquement les cellules contenant tous les candidats filtrés (« ET »).</dd>
+        <dt>[espace]</dt>
+        <dd>Si un filtre est actif et que la cellule actuelle est filtrée, active ou désactive le candidat filtré dans cette cellule.</dd>
+        <dt>[entrée]</dt>
+        <dd>Si un filtre est actif et que la cellule actuelle est filtrée, place le candidat filtré dans cette cellule.</dd>
+        <dt>[&gt;], [.]</dt>
+        <dd>Si un filtre est actif, sélectionne le chiffre suivant.</dd>
+        <dt>[&lt;], [,]</dt>
+        <dd>Si un filtre est actif, sélectionne le chiffre précédent.</dd>
+    </dl>
+
+    <h1>Coloriage</h1>
+    <dl>
+        <dt>[a]/[A], [b]/[B], [c]/[C], [d]/[D], [e]/[E]</dt>
+        <dd>Définit ou active/désactive la couleur d'arrière-plan de la cellule sélectionnée.</dd>
+        <dt>[r]</dt>
+        <dd>Rétablit la couleur d'arrière-plan d'origine de toutes les cellules.</dd>
+    </dl>
+
+    <h1>Divers</h1>
+    <dl>
+        <dt>[shift][ctrl]</dt>
+        <dd>Affiche tous les candidats possibles dans la cellule active (uniquement si « Options | Afficher tous les candidats » n'est pas activé).</dd>
+        <dt>[shift][alt]</dt>
+        <dd>Affiche tous les candidats possibles dans toutes les cellules (uniquement si « Options | Afficher tous les candidats » n'est pas activé).</dd>
+    </dl>
+
+    <h1>Menus et boîtes de dialogue</h1>
+    <dl>
+        <dt>[ctrl][n]</dt>
+        <dd>Crée un nouveau sudoku aléatoire.</dd>
+        <dt>[ctrl][o]</dt>
+        <dd>Ouvre un fichier de sudoku.</dd>
+        <dt>[ctrl][s]</dt>
+        <dd>Enregistre le sudoku.</dd>
+        <dt>[ctrl][p]</dt>
+        <dd>Imprime le sudoku.</dd>
+        <dt>[alt][x]</dt>
+        <dd>Quitte le programme.</dd>
+        <dt>[ctrl][z]</dt>
+        <dd>Annule la dernière action.</dd>
+        <dt>[ctrl][y]</dt>
+        <dd>Rétablit l'action annulée.</dd>
+        <dt>[ctrl][c]</dt>
+        <dd>Copie les candidats dans le presse-papiers.</dd>
+        <dt>[ctrl][g]</dt>
+        <dd>Copie les valeurs initiales dans le presse-papiers.</dd>
+        <dt>[ctrl][v]</dt>
+        <dd>Colle un sudoku depuis le presse-papiers.</dd>
+        <dt>[ctrl][r]</dt>
+        <dd>Réinitialise la partie.</dd>
+        <dt>[ctrl][shift][p]</dt>
+        <dd>Ouvre les préférences.</dd>
+        <dt>[ctrl][shift][1] ... [ctrl][shift][5]</dt>
+        <dd>Définit le niveau de difficulté des nouveaux sudokus (1 : Facile à 5 : Extrême).</dd>
+        <dt>[alt][F12]</dt>
+        <dd>Affiche un indice vague.</dd>
+        <dt>[ctrl][F12]</dt>
+        <dd>Affiche un indice précis.</dd>
+        <dt>[F12]</dt>
+        <dd>Affiche l'étape suivante de la résolution.</dd>
+        <dt>[F11]</dt>
+        <dd>Place tous les singles.</dd>
+        <dt>[ctrl][shift][s]</dt>
+        <dd>Affiche uniquement la grille de sudoku.</dd>
+        <dt>[ctrl][shift][u]</dt>
+        <dd>Affiche le résumé des étapes utilisées pour résoudre le sudoku.</dd>
+        <dt>[ctrl][shift][o]</dt>
+        <dd>Affiche la ou les solutions.</dd>
+        <dt>[ctrl][shift][a]</dt>
+        <dd>Affiche toutes les étapes possibles pour la situation actuelle.</dd>
+    </dl>
+  </body>
+</html>

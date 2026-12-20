@@ -24,12 +24,24 @@ package sudoku;
  * @author hobiwan
  */
 public enum SolutionCategory {
-	SINGLES("Singles"), INTERSECTIONS("Intersections"), SUBSETS("Subsets"), BASIC_FISH("Basic Fish"),
-	FINNED_BASIC_FISH("(Sashimi) Finned Fish"), FRANKEN_FISH("Franken Fish"),
-	FINNED_FRANKEN_FISH("Finned Franken Fish"), MUTANT_FISH("Mutant Fish"), FINNED_MUTANT_FISH("Finned Mutant Fish"),
-	SINGLE_DIGIT_PATTERNS("Single Digit Patterns"), COLORING("Coloring"), UNIQUENESS("Uniqueness"),
-	CHAINS_AND_LOOPS("Chains and Loops"), WINGS("Wings"), ALMOST_LOCKED_SETS("Almost Locked Sets"),
-	ENUMERATIONS("Enumerations"), MISCELLANEOUS("Miscellaneous"), LAST_RESORT("Last Resort");
+	SINGLES(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SINGLES")),
+	INTERSECTIONS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("INTERSECTIONS")),
+	SUBSETS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SUBSETS")),
+	BASIC_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("BASIC_FISH")),
+	FINNED_BASIC_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_BASIC_FISH")),
+	FRANKEN_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FRANKEN_FISH")),
+	FINNED_FRANKEN_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_FRANKEN_FISH")),
+	MUTANT_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("MUTANT_FISH")),
+	FINNED_MUTANT_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_MUTANT_FISH")),
+	SINGLE_DIGIT_PATTERNS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SINGLE_DIGIT_PATTERNS")),
+	COLORING(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("COLORING")),
+	UNIQUENESS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("UNIQUENESS")),
+	CHAINS_AND_LOOPS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("CHAINS_AND_LOOPS")),
+	WINGS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("WINGS")),
+	ALMOST_LOCKED_SETS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("ALMOST_LOCKED_SETS")),
+	ENUMERATIONS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("ENUMERATIONS")),
+	MISCELLANEOUS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("MISCELLANEOUS")),
+	LAST_RESORT(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("LAST_RESORT"));
 
 	private String categoryName;
 
