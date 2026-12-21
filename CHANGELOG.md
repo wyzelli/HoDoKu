@@ -10,7 +10,7 @@ Java/Swing.
 - Other platforms: run `java -jar HoDoKu.jar` (Java 21 or newer).
 - Online: play in the browser at https://hodoku.dev/play/
 
-Available languages: English, German and Spanish.
+Available languages: English, French, German and Spanish.
 
 Downloads and per-release notes: https://github.com/wyzelli/HoDoKu/releases
 Website: https://hodoku.dev/
@@ -21,6 +21,10 @@ Change log
 Unreleased
 ----------
 
+- Added: French (fr) translation covering all dialogs, menus, technique
+  names, solution categories and the keyboard help page. Select "Français"
+  under Options -> Preferences -> General -> Language. (#52, contributed by
+  Leche-Pascual)
 - Fixed: on macOS, generating puzzles (especially in Learning mode) could
   leave translucent "Create sudoku" ghost windows on the desktop and in the
   Dock menu. The progress dialog is now always closed properly, and Cancel,
