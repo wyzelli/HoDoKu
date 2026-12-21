@@ -24,42 +24,45 @@ package sudoku;
  * @author hobiwan
  */
 public enum SolutionCategory {
-	SINGLES(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SINGLES")),
-	INTERSECTIONS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("INTERSECTIONS")),
-	SUBSETS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SUBSETS")),
-	BASIC_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("BASIC_FISH")),
-	FINNED_BASIC_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_BASIC_FISH")),
-	FRANKEN_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FRANKEN_FISH")),
-	FINNED_FRANKEN_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_FRANKEN_FISH")),
-	MUTANT_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("MUTANT_FISH")),
-	FINNED_MUTANT_FISH(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("FINNED_MUTANT_FISH")),
-	SINGLE_DIGIT_PATTERNS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("SINGLE_DIGIT_PATTERNS")),
-	COLORING(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("COLORING")),
-	UNIQUENESS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("UNIQUENESS")),
-	CHAINS_AND_LOOPS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("CHAINS_AND_LOOPS")),
-	WINGS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("WINGS")),
-	ALMOST_LOCKED_SETS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("ALMOST_LOCKED_SETS")),
-	ENUMERATIONS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("ENUMERATIONS")),
-	MISCELLANEOUS(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("MISCELLANEOUS")),
-	LAST_RESORT(java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString("LAST_RESORT"));
+	SINGLES,
+	INTERSECTIONS,
+	SUBSETS,
+	BASIC_FISH,
+	FINNED_BASIC_FISH,
+	FRANKEN_FISH,
+	FINNED_FRANKEN_FISH,
+	MUTANT_FISH,
+	FINNED_MUTANT_FISH,
+	SINGLE_DIGIT_PATTERNS,
+	COLORING,
+	UNIQUENESS,
+	CHAINS_AND_LOOPS,
+	WINGS,
+	ALMOST_LOCKED_SETS,
+	ENUMERATIONS,
+	MISCELLANEOUS,
+	LAST_RESORT;
 
+	/**
+	 * Overrides the localized name if set via {@link #setCategoryName(String)}.
+	 */
 	private String categoryName;
-
-	SolutionCategory() {
-		// für XMLEncoder
-	}
-
-	SolutionCategory(String catName) {
-		categoryName = catName;
-	}
 
 	@Override
 	public String toString() {
-		return "enum SolutionCategory: " + categoryName;
+		return "enum SolutionCategory: " + getCategoryName();
 	}
 
+	/**
+	 * Returns the localized category name. The bundle is looked up on every call
+	 * (ResourceBundle caches it), so the name follows the language chosen in
+	 * HoDoKu rather than the locale active when this enum was first loaded.
+	 */
 	public String getCategoryName() {
-		return categoryName;
+		if (categoryName != null) {
+			return categoryName;
+		}
+		return java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString(name());
 	}
 
 	public void setCategoryName(String name) {
