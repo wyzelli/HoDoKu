@@ -24,30 +24,45 @@ package sudoku;
  * @author hobiwan
  */
 public enum SolutionCategory {
-	SINGLES("Singles"), INTERSECTIONS("Intersections"), SUBSETS("Subsets"), BASIC_FISH("Basic Fish"),
-	FINNED_BASIC_FISH("(Sashimi) Finned Fish"), FRANKEN_FISH("Franken Fish"),
-	FINNED_FRANKEN_FISH("Finned Franken Fish"), MUTANT_FISH("Mutant Fish"), FINNED_MUTANT_FISH("Finned Mutant Fish"),
-	SINGLE_DIGIT_PATTERNS("Single Digit Patterns"), COLORING("Coloring"), UNIQUENESS("Uniqueness"),
-	CHAINS_AND_LOOPS("Chains and Loops"), WINGS("Wings"), ALMOST_LOCKED_SETS("Almost Locked Sets"),
-	ENUMERATIONS("Enumerations"), MISCELLANEOUS("Miscellaneous"), LAST_RESORT("Last Resort");
+	SINGLES,
+	INTERSECTIONS,
+	SUBSETS,
+	BASIC_FISH,
+	FINNED_BASIC_FISH,
+	FRANKEN_FISH,
+	FINNED_FRANKEN_FISH,
+	MUTANT_FISH,
+	FINNED_MUTANT_FISH,
+	SINGLE_DIGIT_PATTERNS,
+	COLORING,
+	UNIQUENESS,
+	CHAINS_AND_LOOPS,
+	WINGS,
+	ALMOST_LOCKED_SETS,
+	ENUMERATIONS,
+	MISCELLANEOUS,
+	LAST_RESORT;
 
+	/**
+	 * Overrides the localized name if set via {@link #setCategoryName(String)}.
+	 */
 	private String categoryName;
-
-	SolutionCategory() {
-		// für XMLEncoder
-	}
-
-	SolutionCategory(String catName) {
-		categoryName = catName;
-	}
 
 	@Override
 	public String toString() {
-		return "enum SolutionCategory: " + categoryName;
+		return "enum SolutionCategory: " + getCategoryName();
 	}
 
+	/**
+	 * Returns the localized category name. The bundle is looked up on every call
+	 * (ResourceBundle caches it), so the name follows the language chosen in
+	 * HoDoKu rather than the locale active when this enum was first loaded.
+	 */
 	public String getCategoryName() {
-		return categoryName;
+		if (categoryName != null) {
+			return categoryName;
+		}
+		return java.util.ResourceBundle.getBundle("intl/SolutionCategory").getString(name());
 	}
 
 	public void setCategoryName(String name) {
