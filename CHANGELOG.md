@@ -18,18 +18,37 @@ Website: https://hodoku.dev/
 
 Change log
 ==========
-Unreleased
-----------
+Version 2.7.0 (2026-12-24)
+--------------------------
 
 - Added: French (fr) translation covering all dialogs, menus, technique
   names, solution categories and the keyboard help page. Select "Français"
   under Options -> Preferences -> General -> Language. (#52, contributed by
   Leche-Pascual)
+- Added: Windows installer (`Hodoku-windows.msi`) with a Start menu entry and
+  an optional desktop shortcut (#19), and a Microsoft Store version (#20).
+  Both first appeared as 2.6.0 packages after that release.
+- Fixed: technique names now follow the language chosen in HoDoKu. Before,
+  they used the computer's language, so parts of the program could mix two
+  languages.
+- Fixed: Find All Steps could stop with an error because steps, including
+  ALS steps, were sorted inconsistently (#30, #32).
+- Fixed: ALS-XY-Chains were sometimes missed. The search now covers every
+  chain up to the length limit (#23).
+- Fixed: solvers running in the background could interfere with each other,
+  causing wrong chain eliminations or errors (#38).
+- Fixed: one-sided and single-elimination AICs are now reported as AICs
+  (#42), and AICs ending on a group node as Grouped AICs (#44).
+- Fixed: a step no longer lists the same elimination twice (#34), and
+  displaying a step no longer changes it (#36).
+- Fixed: changing the ALS chain length in Find All Steps now takes effect on
+  every search (#47).
 - Fixed: on macOS, generating puzzles (especially in Learning mode) could
   leave translucent "Create sudoku" ghost windows on the desktop and in the
   Dock menu. The progress dialog is now always closed properly, and Cancel,
   Escape and the window close button stop generation without freezing the
   window (#26).
+- Removed: the ALS "Forward only" option in Find All Steps (#48).
 - Changed: when the SukakuExplainer difficulty rating cannot run at all, the
   SE label is hidden from the status bar instead of showing "SE n/a" for every
   puzzle. This applies to the online version at hodoku.dev/play, which can't
@@ -37,6 +56,8 @@ Unreleased
   can't be rated.
 - Changed: the online version no longer includes SukakuExplainer, so its
   download is about 750 KB smaller.
+- Changed: Help menu links follow the project's new address,
+  github.com/wyzelli/HoDoKu (#51).
 
 Version 2.6.0 (2026-10-07)
 --------------------------
