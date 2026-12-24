@@ -559,6 +559,7 @@ public class Main {
 			// copyright notice
 			System.out.println(MainFrame.VERSION + " - " + MainFrame.BUILD);
 			System.out.println(
+					  "Copyright (C) 2022-26 Wyzelli and contributors\r\n" +
 					  "Copyright (C) 2022 Charmingpea\r\n" +
 					  "Copyright (C) 2019-20 PseudoFish\r\n" + 
 					  "Copyright (C) 2008-12 Bernhard Hobiger\r\n" + "\r\n" +

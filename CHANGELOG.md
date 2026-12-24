@@ -56,6 +56,8 @@ Version 2.7.0 (2026-12-24)
   can't be rated.
 - Changed: the online version no longer includes SukakuExplainer, so its
   download is about 750 KB smaller.
+- Changed: the About dialog now credits Wyzelli and contributors, and the
+  French translator.
 - Changed: Help menu links follow the project's new address,
   github.com/wyzelli/HoDoKu (#51).
 
