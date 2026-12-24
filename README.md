@@ -94,6 +94,9 @@ and signs the `Hodoku.exe` inside the zip via SignPath's
 - Spanish (`es`): Emanuel Marquez ([@emproducciones2257](https://github.com/emproducciones2257)).
   The language files live in `src/intl/*_es.properties` and `src/help/keyboard_es.html`;
   pick "Español" under Options → Preferences → General → Language.
+- French (`fr`): [@Leche-Pascual](https://github.com/Leche-Pascual).
+  The language files live in `src/intl/*_fr.properties` and `src/help/keyboard_fr.html`;
+  pick "Français" under Options → Preferences → General → Language.
 
 ## Code signing policy
 
